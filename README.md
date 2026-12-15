@@ -62,7 +62,9 @@
 | 🧠 البطاقات والألعاب | مراجعة ببطاقات متباعدة وألعاب من ملاحظاتك |
 | ⏱️ التركيز | مؤقت دراسة وخطة لليوم |
 | 🏆 الإنجازات | نقاط ومستويات وتحديات، ويمكن إخفاؤها |
-| 🎓 العلامات والتقويم | علامات كل مساق، وتقويم شهري وأسبوعي |
+| 📅 التقويم | نقطة على كل يوم فيه تسليم أو امتحان أو كويز، واضغط اليوم لترى ما فيه |
+| 🔔 التذكيرات | إشعار على هاتفك قبل المواعيد، ومنبّه تختار وقته لكل موعد |
+| 🎓 العلامات | علامات كل مساق |
 | 💬 الرسائل والمنتديات | المحادثات والإشعارات، وقراءة المنتديات والإعلانات |
 | 👥 مجموعات الدراسة | روابط واتساب وتيليغرام الموجودة في مساقاتك |
 | 🤖 المساعد | أسئلة جاهزة، ومحادثة ذكاء اصطناعي اختيارية بمفتاحك الخاص |
@@ -129,7 +131,9 @@ The standard Moodle interface is bad for students: content is scattered over man
 | 🧠 Flashcards and games | Spaced repetition and games made from your notes |
 | ⏱️ Focus | Study timer and a plan for the day |
 | 🏆 Achievements | Points, levels and challenges, which you can hide |
-| 🎓 Grades and calendar | Grades for each course, monthly and weekly calendar |
+| 📅 Calendar | A dot on every day with a deadline, exam or quiz; tap the day to see what is on it |
+| 🔔 Reminders | A phone notification before deadlines, and an alert you can time for each one |
+| 🎓 Grades | Grades for each course |
 | 💬 Messages and forums | Chats and notifications; forums and announcements are read-only |
 | 👥 Study groups | WhatsApp and Telegram links found in your courses |
 | 🤖 Assistant | Ready-made questions, plus optional AI chat with your own API key |
